@@ -1,1 +1,1 @@
-Welcome to the CustomVillagerTrades wiki!
+This page will explain how to download and install the plugin.
